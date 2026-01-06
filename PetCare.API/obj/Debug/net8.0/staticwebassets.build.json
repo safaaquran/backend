@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "siTgMjecC+8MOeBERsvlZAWMT9BUJgXzUX9Po3tsfbI=",
+  "Source": "PetCare.API",
+  "BasePath": "_content/PetCare.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
